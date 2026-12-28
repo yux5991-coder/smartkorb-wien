@@ -937,7 +937,7 @@
     "district": "Donaustadt",
     "lat": 48.2328026,
     "lng": 16.4122062,
-    "openingHours": "Mo-Fr 07:40-20:00; Sa 07:40-18:00"
+    "openingHours": "Mo-Fr 07:15-19:30; Sa 07:15-18:00"
   },
   {
     "id": "osm-node-1530434723",
@@ -6933,10 +6933,10 @@
     "id": "osm-node-814103872",
     "retailerId": "billa",
     "name": "Billa",
-    "address": "Linzer Straße 36, 1140 Wien",
+    "address": "Linzer Straße 34, 1140 Wien",
     "district": "Penzing",
-    "lat": 48.1932834,
-    "lng": 16.3121725,
+    "lat": 48.1932528,
+    "lng": 16.3123409,
     "openingHours": "Mo-Fr 07:15-19:30; Sa 07:15-18:00"
   },
   {
